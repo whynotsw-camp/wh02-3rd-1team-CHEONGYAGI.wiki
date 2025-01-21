@@ -1,1 +1,3 @@
-Welcome to the wh02-3rd-1team-CHEONGYAGI wiki!
+청약을 처음 하는 사람들을 위한 청약 정보를 알려주는 챗봇 서비스
+
+***
